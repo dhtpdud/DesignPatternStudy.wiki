@@ -62,7 +62,7 @@ public class CalculatorPM : IPlus, IMinus
 }
 ~~~~
 ~~~~c#
-class CalculatorMD : IMul, IDiv
+public class CalculatorMD : IMul, IDiv
 {
     public mul(float a, float b) {return a * b}
     public div(float a, float b) {return a / b}
