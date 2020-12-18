@@ -17,15 +17,17 @@ public interface IArithmetic
     float mul(float a, float b);
     float div(float a, float b);
 }
-
-public class CalculatorPM: IArithmetic
+~~~~
+~~~~c#
+public class CalculatorPM : IArithmetic
 {
     public plus(float a, float b) {return a + b}
     public minus(float a, float b) {return a - b}
     public mul(float a, float b) {Debug.WriteLine("지원하지 않는 함수"); return null}
     public div(float a, float b) {Debug.WriteLine("지원하지 않는 함수"); return null}
 }
-
+~~~~
+~~~~c#
 public class CalculatorMD : IArithmetic
 {
     public plus(float a, float b) {Debug.WriteLine("지원하지 않는 함수"); return null}
@@ -51,13 +53,15 @@ public interface IPlus { float plus(float a, float b); }
 public interface IMinus { float minus(float a, float b); }
 public interface IMul{ float mul(float a, float b); }
 public interface IDiv { float div(float a, float b); }
-
+~~~~
+~~~~c#
 public class CalculatorPM : IPlus, IMinus
 {
     public plus(float a, float b) {return a + b}
     public minus(float a, float b) {return a - b}
 }
-
+~~~~
+~~~~c#
 class CalculatorMD : IMul, IDiv
 {
     public mul(float a, float b) {return a * b}
