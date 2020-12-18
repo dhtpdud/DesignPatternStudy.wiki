@@ -1,27 +1,71 @@
 # DIP ([의존](#의존이란) 역전 원칙)
->1. 상위 모듈은 하위 모듈에 의존해서는 안된다. 상위 모듈과 하위 모듈 모두 추상화에 의존해야 한다.  
+>1. 상위수준에 위치한 개체는 하위수준에 위치한 개체에 의존해서는 안된다. **상위개체, 하위개체 모두 추상화에 의존**해야 한다.  
 >2. 추상화는 세부 사항에 의존해서는 안된다. 세부사항이 추상화에 의존해야 한다.
 
 ***
 
 ## 예제
-![DIP 예시](https://github.com/dhtpdud/DesignPatternStudy/blob/main/Images/DIP_1.jpg "DIP 예시") 
-[출처](https://defacto-standard.tistory.com/113 "그림 출처")  
-변하기 쉬운 것 = 장난감  
-변하기 어려운 것 = 아이가 장난감을 가지고 놀 사실
+장남감을 가지고 노는 아이를 만들어 볼 것이다.
+
+<img src = "https://github.com/dhtpdud/DesignPatternStudy/blob/main/Images/DIP_1.jpg" width="40%">
+
+해당 다이어그램대로 코드를 짜보겠다.
+
+~~~~java
+public class Robot{
+    public String toString() {
+        return "로봇을 가지고 놉니다.";
+    }
+}
+public class Car{...}
+public class Lego{...}
+~~~~
 ~~~~java
 public class Kid {
-    private Toy toy;
+    private Robot robot;
+    private Car car;
+    private Lego lego;
 
-    public void setToy(Toy toy) {
-        this.toy = toy;
+    public Kid(Robot robot, Car car, Lego lego)
+    {
+        this.robot = robot;
+        this.car = car;
+        this.lego = lego;
     }
 
-    public void play() {
-        System.out.println(toy.toString());
+    public void playRobot() {
+        System.out.println(robot.toString());
+    }
+    public void playCar() {
+        System.out.println(car.toString());
+    }
+    public void playLego() {
+        System.out.println(lego.toString());
     }
 }
 ~~~~
+~~~~java
+public class Main{
+    public static void main(String[] args) {
+
+        Kid kid = new Kid(new Robot(), new Car(), new Lego());
+
+        kid.playRobot();
+
+        kid.playCar();
+    }
+}
+~~~~
+
+Kid클래스는 하위수준의 개체인 장난감클래스 들에게 의존함으로서, 장난감을
+
+이렇게 되면, 3장난감 말고도 비행기, 기차 등 새로운 장난감이 들어올 때마다, 매번 Kid 클래스에 새로운 장난감을 선언하고, 생성자 매개변수 추가, 초기화 코드 추가까지 해주어야 한다.  
+**∴해당 코드는 DIP원칙은 물론, OCP원칙 또한 어긋난다.**
+
+**그렇다면 어떻게 고쳐야 할까?**
+
+<img src = "https://github.com/dhtpdud/DesignPatternStudy/blob/main/Images/DIP_2.jpg" width="40%">
+
 ~~~~java
 public class Robot extends Toy {
     public String toString() {
@@ -32,15 +76,39 @@ public class Car extends Toy{...}
 public class Lego extends Toy{...}
 ~~~~
 ~~~~java
+public class Kid {
+    private Toy toy;
+
+    // setter를 통해, 의존성 주입을 실천하였다.
+    public void setToy(Toy toy) {
+        this.toy = toy;
+    }
+
+    public void play() {
+        System.out.println(toy.toString());
+    }
+}
+~~~~
+~~~~java
 public class Main{
     public static void main(String[] args) {
         Toy t = new Robot();
         Kid k = new Kid();
         k.setToy(t);
         k.play();
+        //로봇을 가지고 놉니다.
+
+        t = new Car();
+        k.setToy(t);
+        k.play();
+        //자동차를 가지고 놉니다.
     }
 }
 ~~~~
+
+Toy이라는 추상 클래스 또는 인터페이스를 만들어, 장난감에 해당하는 클래스들은 Toy를 상속 받도록 만들었다.  
+또한, 생성자에 의존하고있던 장난감 초기화기능을, setter메소드를 따로 추가함으로서, 의존성 주입을 실천하였다.
+    이로써, 
 
 ***
 # 주석
@@ -69,3 +137,6 @@ public class PC {
 }
 ~~~~
 해당 예제의 경우 PC는 Internet과 Game에 의존하고 있다.
+
+## 의존성 주입(Dependency Injection)이란?
+> 하나의 개체가 다른 개체의 의존성을 제공하는 테크닉
