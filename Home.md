@@ -13,19 +13,19 @@
   - [Dependency Inversion Principle (의존 역전 원칙)](https://github.com/dhtpdud/DesignPatternStudy/wiki/SOLID:-Dependency-Inversion-Principle-(%EC%9D%98%EC%A1%B4-%EC%97%AD%EC%A0%84-%EC%9B%90%EC%B9%99))
     - [의존이란?](https://github.com/dhtpdud/DesignPatternStudy/wiki/SOLID:-Dependency-Inversion-Principle-(%EC%9D%98%EC%A1%B4-%EC%97%AD%EC%A0%84-%EC%9B%90%EC%B9%99)#f1)
     - [의존성 주입이란?](https://github.com/dhtpdud/DesignPatternStudy/wiki/SOLID:-Dependency-Inversion-Principle-(%EC%9D%98%EC%A1%B4-%EC%97%AD%EC%A0%84-%EC%9B%90%EC%B9%99)#f2)
-- 옵저버 패턴
-- 데코레이터 패턴
-- 팩토리 패턴
-- 싱글턴 패턴
-- 어댑터, 퍼사드 패턴
-- 템플릿 메소드 패턴
-- 이터레이터, 컴포지트 패턴
-- 스트래티지 패턴
-- 스테이트 패턴
+- 옵저버 패턴 (Observer pattern)
+- 데코레이터 패턴 (Decorator pattern)
+- 팩토리 패턴 (Factory pattern)
+- 싱글턴 패턴 (Singleton pattern)
+- 어댑터, 퍼사드 패턴 (Adapter, Facade pattern)
+- 템플릿 메소드 패턴 (Template pattern)
+- 이터레이터, 컴포지트 패턴 (Iterator pattern)
+- 커맨드 패턴 (Command pattern)
+- 스트래티지 패턴 (Strategy pattern)
+- 스테이트 패턴 (State pattern)
   - 스트래티지 패턴과의 유사성
-- 커맨드 패턴
-- 프록시 패턴
-- 컴파운드 패턴
+- 프록시 패턴 (Proxy pattern)
+- 컴파운드 패턴 (Compound pattern)
 
 ***
 
