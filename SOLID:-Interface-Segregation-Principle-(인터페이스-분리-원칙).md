@@ -17,23 +17,20 @@ public interface IArithmetic
     float mul(float a, float b);
     float div(float a, float b);
 }
-~~~~
-~~~~c#
+
 public class CalculatorPM : IArithmetic
 {
-    public float plus(float a, float b) {return a + b}
-    public float minus(float a, float b) {return a - b}
-    public float mul(float a, float b) {Debug.WriteLine("지원하지 않는 함수"); return null}
-    public float div(float a, float b) {Debug.WriteLine("지원하지 않는 함수"); return null}
+    public float plus(float a, float b) {return a + b;}
+    public float minus(float a, float b) {return a - b;}
+    public float mul(float a, float b) {Debug.WriteLine("지원하지 않는 함수"); return null;}
+    public float div(float a, float b) {Debug.WriteLine("지원하지 않는 함수"); return null;}
 }
-~~~~
-~~~~c#
 public class CalculatorMD : IArithmetic
 {
-    public float plus(float a, float b) {Debug.WriteLine("지원하지 않는 함수"); return null}
-    public float minus(float a, float b) {Debug.WriteLine("지원하지 않는 함수"); return null}
-    public float mul(float a, float b) {return a * b}
-    public float div(float a, float b) {return a / b}
+    public float plus(float a, float b) {Debug.WriteLine("지원하지 않는 함수"); return null;}
+    public float minus(float a, float b) {Debug.WriteLine("지원하지 않는 함수"); return null;}
+    public float mul(float a, float b) {return a * b;}
+    public float div(float a, float b) {return a / b;}
 }
 ~~~~
 
@@ -53,19 +50,16 @@ public interface IPlus { float plus(float a, float b); }
 public interface IMinus { float minus(float a, float b); }
 public interface IMul{ float mul(float a, float b); }
 public interface IDiv { float div(float a, float b); }
-~~~~
-~~~~c#
+
 public class CalculatorPM : IPlus, IMinus
 {
-    public float plus(float a, float b) {return a + b}
-    public float minus(float a, float b) {return a - b}
+    public float plus(float a, float b) {return a + b;}
+    public float minus(float a, float b) {return a - b;}
 }
-~~~~
-~~~~c#
 public class CalculatorMD : IMul, IDiv
 {
-    public float mul(float a, float b) {return a * b}
-    public float div(float a, float b) {return a / b}
+    public float mul(float a, float b) {return a * b;}
+    public float div(float a, float b) {return a / b;}
 }
 ~~~~
 
