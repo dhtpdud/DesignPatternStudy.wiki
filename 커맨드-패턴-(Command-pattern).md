@@ -40,7 +40,7 @@ public class TV
 }
 ~~~~
 
-**Concreate 클래스**
+**Concreate Command 클래스**
 ~~~~c#
 // 불을 켜는 LightOnCommand 클래스
 public class LightOnCommand : Command
