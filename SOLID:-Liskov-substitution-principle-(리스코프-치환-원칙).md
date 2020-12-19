@@ -8,5 +8,4 @@
 ## 위반 예제
 1. Circle-ellipse problem (원-타원 문제)  
 2. Square-Rectangle Problem (정사각형-직사각형 문제)
-    - 정사각형(하위)은 직사각형(상위)이 될 수 없다.  
-    ∴ LSP에 위배 된다.
+    - 정사각형(하위)은 직사각형(상위)이 될 수 없다.<sup>🛑LSP위반</sup>
