@@ -5,7 +5,7 @@
 
 
 ## 목차
-- SOLID 원칙
+- SOLID 원칙<sup name="a1">[[1]](#f1)</sup>
   - [Single Responsiblity Principle (단일 책임 원칙)](https://github.com/dhtpdud/DesignPatternStudy/wiki/SOLID:-Single-Responsiblity-Principle-(%EB%8B%A8%EC%9D%BC-%EC%B1%85%EC%9E%84-%EC%9B%90%EC%B9%99))
   - [Open-Closed Principle (개방-패쇄 원칙)](https://github.com/dhtpdud/DesignPatternStudy/wiki/SOLID:-Open-Closed-Principle-(%EA%B0%9C%EB%B0%A9-%ED%8F%90%EC%87%84-%EC%9B%90%EC%B9%99))
   - [Liskov Substitution Principle (리스코프 치환 원칙)](https://github.com/dhtpdud/DesignPatternStudy/wiki/SOLID:-Liskov-substitution-principle-(%EB%A6%AC%EC%8A%A4%EC%BD%94%ED%94%84-%EC%B9%98%ED%99%98-%EC%9B%90%EC%B9%99))
@@ -24,3 +24,9 @@
 - 스테이트 패턴
 - 프록시 패턴
 - 컴파운드 패턴
+
+***
+
+> <sup name="f1">[1]</sup> 객체 지향 프로그래밍 및 설계의 다섯 가지 기본 원칙.<sup>[[↺]](#a1)</sup>  
+프로그래머가 시간이 지나도 유지 보수와 확장이 쉬운 시스템을 만들고자 할 때 이 원칙들을 함께 적용할 수 있다.  
+SOLID 원칙들은 소프트웨어 작업에서 프로그래머가 소스 코드가 읽기 쉽고 확장하기 쉽게 될 때까지 소프트웨어 소스 코드를 리팩터링하여 코드 냄새를 제거하기 위해 적용할 수 있는 지침이다.<sup>출처: [위키백과](https://ko.wikipedia.org/wiki/SOLID_(%EA%B0%9D%EC%B2%B4_%EC%A7%80%ED%96%A5_%EC%84%A4%EA%B3%84))</sup>
