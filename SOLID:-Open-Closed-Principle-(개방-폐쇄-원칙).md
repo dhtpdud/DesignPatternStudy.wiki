@@ -11,5 +11,5 @@
 
 ***
 
-## 예제
+## 위반 예제
 * [아이와 장난감 예제](https://github.com/dhtpdud/DesignPatternStudy/wiki/SOLID:-Dependency-Inversion-Principle-(%EC%9D%98%EC%A1%B4-%EC%97%AD%EC%A0%84-%EC%9B%90%EC%B9%99)#위반-예제java)
