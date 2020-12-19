@@ -4,7 +4,7 @@
 
 ***
 
-## 예제
+## 예제<sup>Java</sup>
 장남감을 가지고 노는 아이를 만들어 볼 것이다.
 
 <img src = "https://github.com/dhtpdud/DesignPatternStudy/blob/main/Images/DIP_1.jpg" width="40%">
