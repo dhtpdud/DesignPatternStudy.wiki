@@ -6,6 +6,7 @@
 
 ## 위반 예제<sup>Java</sup>
 ### 아이와 장난감
+장난감을 가지고 노는 아이를 만들어보겠다.
 
 <img src = "https://github.com/dhtpdud/DesignPatternStudy/blob/main/Images/DIP_1.jpg" width="40%">
 
