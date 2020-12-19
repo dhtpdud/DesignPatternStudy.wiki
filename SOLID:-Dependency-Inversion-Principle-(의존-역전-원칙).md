@@ -61,7 +61,7 @@ public class Main{
 상위수준의 개체인 Kid클래스가 하위수준의 개체인 장난감클래스들에게 의존하고있다.
 
 이렇게 되면, 3장난감 말고도 비행기, 기차 등 새로운 장난감이 들어올 때마다, 매번 Kid 클래스에 새로운 장난감을 선언하고, 생성자 매개변수 추가, 초기화 코드 추가까지 해주어야 한다.  
-**∴해당 코드는 DIP은 물론, [OCP](https://github.com/dhtpdud/DesignPatternStudy/wiki/SOLID:-Open-Closed-Principle-(%EA%B0%9C%EB%B0%A9-%ED%8F%90%EC%87%84-%EC%9B%90%EC%B9%99)) 또한 위배된다.**
+**∴해당 코드는, DIP는 물론 [OCP](https://github.com/dhtpdud/DesignPatternStudy/wiki/SOLID:-Open-Closed-Principle-(%EA%B0%9C%EB%B0%A9-%ED%8F%90%EC%87%84-%EC%9B%90%EC%B9%99)) 또한 위배된다.**
 
 **그렇다면 어떻게 고쳐야 할까?**
 
