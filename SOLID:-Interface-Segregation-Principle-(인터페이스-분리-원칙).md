@@ -17,7 +17,8 @@ public interface IArithmetic
     float mul(float a, float b);
     float div(float a, float b);
 }
-
+~~~~
+~~~~c#
 public class CalculatorPM : IArithmetic
 {
     public float plus(float a, float b) {return a + b;}
@@ -51,7 +52,8 @@ public interface IPlus { float plus(float a, float b); }
 public interface IMinus { float minus(float a, float b); }
 public interface IMul{ float mul(float a, float b); }
 public interface IDiv { float div(float a, float b); }
-
+~~~~
+~~~~c#
 public class CalculatorPM : IPlus, IMinus
 {
     public float plus(float a, float b) {return a + b;}
