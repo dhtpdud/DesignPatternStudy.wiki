@@ -46,7 +46,7 @@ CalculatorMD 클래스는 **곱셈과 나눗셈 만**을 지원한다.
 
 **∴해당 코드는 ISP에 위배된다.**
 
-그렇다면 어떻게 고쳐야 할까?
+**그렇다면 어떻게 고쳐야 할까?**
 
 ~~~~c#
 public interface IPlus { float plus(float a, float b); }
