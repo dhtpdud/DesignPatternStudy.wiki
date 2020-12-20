@@ -16,6 +16,31 @@ interface Pizza {
     public void box();
 }
 ~~~~
+**Product 클래스**
+~~~~java
+public class NYStyleCheesePizza extends Pizz {
+    public NYStyleCheesePizza() {
+        name = "NY Style Sauce and Cheese Pizza";
+        dough = "Thin Crust Dough";
+        sauce = "Marinara Sauce";
+
+        toppings.add("Grated Reggiano Cheese");
+    }
+}
+public class ChicagoStyleCheesePizzaextends Pizz {
+    public ChicagoStyleCheesePizza() {
+        name = "Chicago Style Deep Dish Cheese Pizza";
+        dough = "Extra Thick Crust Dough";
+        sauce = "Plum Tomato Sauce";
+
+        toppings.add("Shredded Mozzarella Cheese");
+    }
+    void cut() {
+        System.out.println("Cutting the pizza into square slices");
+    }
+}
+//... 기타 등등 피자
+~~~~
 
 **Creator(추상) 클래스**
 ~~~~java
@@ -69,8 +94,8 @@ class MainClass
         PizzaStore nyStore = new NYPizzaStore();
         PizzaStore chicagoStore = new ChicagoPizzaStore();
 
-        Pizza pizza = nyStore.orderPizza("cheese");
-        Pizza pizza1 = chicagoStore.orderPizza("pepperoni");
+        Pizza pizza1 = nyStore.orderPizza("cheese");
+        Pizza pizza2 = chicagoStore.orderPizza("pepperoni");
     }
 }
 ~~~~
