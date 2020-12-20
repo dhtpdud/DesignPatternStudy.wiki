@@ -5,7 +5,7 @@
 
 ### 다이어그램
 
-<img src = "https://github.com/dhtpdud/DesignPatternStudy/blob/main/Images/state_pattern_1.png" width="50%">
+<img src = "https://github.com/dhtpdud/DesignPatternStudy/blob/main/Images/state_pattern_1.jpg"><sup>출처: [위키백과](https://ko.wikipedia.org/wiki/%EC%83%81%ED%83%9C_%ED%8C%A8%ED%84%B4)</sup>
 
 ## 예제
 ### 총<sup>C#</sup>
@@ -159,10 +159,10 @@ class MainClass
 전략 패턴과 상태 패턴의 구조는 매우 비슷하다.
 
 ### 상태 패턴의 다이어그램
-<img src = "https://github.com/dhtpdud/DesignPatternStudy/blob/main/Images/state_pattern_1.png" width="50%">
+<img src = "https://github.com/dhtpdud/DesignPatternStudy/blob/main/Images/state_pattern_1.jpg">
 
 ### 전략 패턴의 다이어그램
-<img src = "https://github.com/dhtpdud/DesignPatternStudy/blob/main/Images/strategy_pattern_1.png" width="50%">
+<img src = "https://github.com/dhtpdud/DesignPatternStudy/blob/main/Images/strategy_pattern_1.jpg">
 
 
 ### 전략 패턴과 상태 패턴의 공통점, 차이점
