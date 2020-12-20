@@ -7,14 +7,14 @@
 Unity의 Event Trigger를 생각하면 된다.
 
 ### 다이어그램
-<img src = "https://github.com/dhtpdud/DesignPatternStudy/blob/main/Images/command-pattern_2.png" width="40%"><sup>[그림출처](https://gmlwjd9405.github.io/2018/07/07/command-pattern.html)</sup>
+<img src = "https://github.com/dhtpdud/DesignPatternStudy/blob/main/Images/command-pattern_2.png" width="50%"><sup>[그림출처](https://gmlwjd9405.github.io/2018/07/07/command-pattern.html)</sup>
 
 ## 예제
 ### 만능 버튼<sup>C#</sup>
 
 형광등 불을 키는 버튼을 만들것이다.
 
-<img src = "https://github.com/dhtpdud/DesignPatternStudy/blob/main/Images/command-pattern_1.png" width="40%">
+<img src = "https://github.com/dhtpdud/DesignPatternStudy/blob/main/Images/command-pattern_1.png" width="50%">
 
 간단하다. 해당 다이어그램대로  
 버튼을 형광등과 곧바로 연결하면 될 것이다.
@@ -84,7 +84,7 @@ class Program
 
 **그렇다면 어떻게 고쳐야 할까?**
 
-<img src = "https://github.com/dhtpdud/DesignPatternStudy/blob/main/Images/command-pattern_2.png" width="40%"><sup>[그림출처](https://gmlwjd9405.github.io/2018/07/07/command-pattern.html)</sup>
+<img src = "https://github.com/dhtpdud/DesignPatternStudy/blob/main/Images/command-pattern_2.png" width="50%"><sup>[그림출처](https://gmlwjd9405.github.io/2018/07/07/command-pattern.html)</sup>
 
 해당 문제는 커맨드 패턴을 적용시키면, 간단히 해결된다.
 
