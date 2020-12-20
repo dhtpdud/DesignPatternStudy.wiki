@@ -106,6 +106,7 @@ class MainClass
 ***
 
 ### 다이어그램
+<img src = "https://github.com/dhtpdud/DesignPatternStudy/blob/main/Images/Abstract_factory-pattern_1.jpg"><sup>출처: [위키피디아](https://en.wikipedia.org/wiki/Abstract_factory_pattern)</sup>
 ## 예제
 ~~~~c#
 ~~~~
