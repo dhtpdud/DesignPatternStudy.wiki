@@ -5,6 +5,7 @@
 ***
 
 ## 위반 예제
+### [만능 버튼<sup>C#</sup>](https://github.com/dhtpdud/DesignPatternStudy/wiki/%EC%BB%A4%EB%A7%A8%EB%93%9C-%ED%8C%A8%ED%84%B4-%28Command-pattern%29/_edit#%EB%A7%8C%EB%8A%A5-%EB%B2%84%ED%8A%BCc)
 ### 아이와 장난감<sup>Java</sup>
 장난감을 가지고 노는 아이를 만들어보겠다.
 
