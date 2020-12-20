@@ -3,6 +3,9 @@
 
 ***
 
+<sup>Unity를 알고있다면?</sup>  
+Unity의 Event Trigger를 생각하면 된다.
+
 ## 예제
 ### 만능 버튼<sup>C#</sup>
 
