@@ -6,6 +6,9 @@
 <sup>Unity를 알고있다면?</sup>  
 Unity의 Event Trigger를 생각하면 된다.
 
+### 다이어그램
+<img src = "https://github.com/dhtpdud/DesignPatternStudy/blob/main/Images/command-pattern_2.png" width="40%"><sup>[그림출처](https://gmlwjd9405.github.io/2018/07/07/command-pattern.html)</sup>
+
 ## 예제
 ### 만능 버튼<sup>C#</sup>
 
