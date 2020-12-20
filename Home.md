@@ -25,7 +25,7 @@
   - 옵저버 패턴 (Observer pattern)
   - 템플릿 메소드 패턴 (Template pattern)
   - [커맨드 패턴 (Command pattern)](https://github.com/dhtpdud/DesignPatternStudy/wiki/%EC%BB%A4%EB%A7%A8%EB%93%9C-%ED%8C%A8%ED%84%B4-(Command-pattern))
-  - 스트래티지 패턴 (Strategy pattern)
+  - [스트래티지 패턴 (Strategy pattern)](https://github.com/dhtpdud/DesignPatternStudy/wiki/%EC%8A%A4%ED%8A%B8%EB%9E%98%ED%8B%B0%EC%A7%80-%ED%8C%A8%ED%84%B4-(Strategy-pattern))
   - 스테이트 패턴 (State pattern)
     - 스트래티지 패턴과의 유사성
 
