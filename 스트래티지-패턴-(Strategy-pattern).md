@@ -3,7 +3,7 @@
 
 ***
 ## 다이어그램
-<img src = "https://github.com/dhtpdud/DesignPatternStudy/blob/main/Images/strategy_pattern_1.png" width="50%">
+<img src = "https://github.com/dhtpdud/DesignPatternStudy/blob/main/Images/strategy_pattern_1.jpg"><sup>출처: [위키백과](https://ko.wikipedia.org/wiki/%EC%A0%84%EB%9E%B5_%ED%8C%A8%ED%84%B4)</sup>
 
 ## 예제
 ### 오리 날다
