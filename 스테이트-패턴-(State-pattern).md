@@ -5,7 +5,7 @@
 
 ### 다이어그램
 
-<img src = "https://github.com/dhtpdud/DesignPatternStudy/blob/main/Images/state_pattern_1.png" width="40%">
+<img src = "https://github.com/dhtpdud/DesignPatternStudy/blob/main/Images/state_pattern_1.png" width="50%">
 
 ## 예제
 ~~~~c#
