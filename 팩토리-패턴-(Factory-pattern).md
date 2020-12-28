@@ -1,7 +1,11 @@
+1. 팩토리 메소드 패턴
+2. 추상 팩토리 패턴
+
+***
+
 # 팩토리 메소드 패턴 (Factory method pattern)
 > **객체 생성을 캡슐화**하는 패턴이다.<sup>출처:[기계인간 John Grib](https://johngrib.github.io/wiki/factory-method-pattern/#%EC%9A%94%EC%95%BD)</sup>
 
-***
 
 ### 다이어그램
 <img src = "https://github.com/dhtpdud/DesignPatternStudy/blob/main/Images/factory_method-pattern_1.jpg"><sup>출처: [위키피디아](https://en.wikipedia.org/wiki/Factory_method_pattern)</sup>
@@ -99,11 +103,11 @@ class MainClass
     }
 }
 ~~~~
-
+***
 # 추상 팩토리 패턴 (Abstract factory pattern)
 > 
 
-***
+
 
 ### 다이어그램
 <img src = "https://github.com/dhtpdud/DesignPatternStudy/blob/main/Images/Abstract_factory-pattern_1.jpg"><sup>출처: [위키피디아](https://en.wikipedia.org/wiki/Abstract_factory_pattern)</sup>
