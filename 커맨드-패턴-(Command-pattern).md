@@ -1,7 +1,6 @@
 # 커맨드 패턴 (Command pattern)
 > **명령 자체를** 객체의 형태로 **캡슐화**하는 패턴
 
-***
 
 <sup>Unity를 알고있다면?</sup>  
 Unity의 Event Trigger를 생각하면 된다.
