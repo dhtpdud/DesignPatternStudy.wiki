@@ -1,7 +1,6 @@
 # 스트래티지 패턴 (Strategy pattern)
 > 전략 패턴(strategy pattern) 또는 정책 패턴(policy pattern)은 **실행 중**에 **알고리즘을 선택**할 수 있게 하는 행위 소프트웨어 디자인 패턴이다.<sup>출처: [위키백과](https://ko.wikipedia.org/wiki/%EC%A0%84%EB%9E%B5_%ED%8C%A8%ED%84%B4)</sup>
 
-***
 ## 다이어그램
 <img src = "https://github.com/dhtpdud/DesignPatternStudy/blob/main/Images/strategy_pattern_1.jpg"><sup>출처: [위키백과](https://ko.wikipedia.org/wiki/%EC%A0%84%EB%9E%B5_%ED%8C%A8%ED%84%B4)</sup>
 
