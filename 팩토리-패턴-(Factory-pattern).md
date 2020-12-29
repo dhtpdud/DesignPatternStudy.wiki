@@ -473,7 +473,7 @@ public class ChicagoPizzaStore : PizzaStore
 }
 ~~~~
 
-#### 재료 공장
+#### 재료 공장 (본격적인 추상 팩토리 예제)
 
 **ProductA, B, C...(추상) 클래스**
 ~~~~c#
