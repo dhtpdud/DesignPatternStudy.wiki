@@ -223,32 +223,27 @@ public abstract class Pizza
 {
 	#region Members
 	private string name;
-        // 재료  목차
-1. [팩토리 메소드 패턴](#팩토리-메소드-패턴-factory-method-pattern)
-2. [추상 팩토리 패턴](#추상-팩토리-패턴-abstract-factory-pattern)
-3. [두 패턴의 공통점과 차이점](#두-패턴의-공통점과-차이점)
-
-***
-
-# 팩토리 메소드 패턴 (Factory method pattern)
-> **객체 생성을 캡슐화**하는 패턴이다.<sup>출처:[기계인간 John Grib](https://johngrib.github.io/wiki/factory-method-pattern/#%EC%9A%94%EC%95%BD)</sup>
-
-
-### 다이어그램
-<img src = "https://github.com/dhtpdud/DesignPatternStudy/blob/main/Images/factory_method-pattern_1.jpg"><sup>출처: [위키피디아](https://en.wikipedia.org/wiki/Factory_method_pattern)</sup>
-## 예제
-### 피자 가게<sup>C# (출처: Head First Design Patterns)</sup>
-
-**Product(추상) 클래스**
-~~~~c#
-public abstract class Pizza
-{
-	#region Members
-	protected string name;
-	protected string dough;
-	protected string sauce;
-	protected ArrayList toppings = new ArrayList();
+	protected IDough dough;
+	protected ISauce sauce;
+	protected IVeggies[] veggies;
+	protected ICheese cheese;
+	protected IPepperoni pepperoni;
+	protected IClams clam;
 	#endregion//Members
+
+	#region Name
+	public string Name
+	{
+		get
+		{
+			return name;
+		}
+		set
+		{
+			name = value;
+		}
+	}
+	#endregion//Name
 
 	#region Constructor
 	public Pizza()
@@ -256,22 +251,7 @@ public abstract class Pizza
 	#endregion//Constructor
 
 	#region Prepare
-	public string Prepare()
-	{
-		StringBuilder sb = new StringBuilder();
-
-		sb.Append("피자 준비중: " + name + "\n");
-		sb.Append("도우: " + dough + "\n");
-		sb.Append("소스: " + sauce + "\n");
-		sb.Append("토핑 추가:" + "\n");
-
-		foreach (string topping in toppings)
-		{
-			sb.Append("\t" + topping + "\n");
-		}
-
-		return sb.ToString();
-	}
+	public abstract string Prepare();
 	#endregion//Prepare
 
 	#region Bake
@@ -294,13 +274,6 @@ public abstract class Pizza
 		return "피자를 피자박스로 포장합니다. \n";
 	}
 	#endregion//Box
-
-	#region GetName
-	public string GetName()
-	{
-		return name;
-	}
-	#endregion//GetName
 }
 ~~~~
 **Product 클래스**
