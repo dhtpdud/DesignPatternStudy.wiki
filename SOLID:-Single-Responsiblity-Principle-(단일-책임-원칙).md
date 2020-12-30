@@ -21,7 +21,3 @@ SRP의 원칙을 지키지 않았을 때 발생하는 상황이다.
 > 한 번에 여러 클래스를 동시에 변경해야 할 때
 
 SRP의 원칙을 과하게 지켰을 때 발생하는 상황이다.
-
-***
-
-정보 출처: [Refactoring GURU](https://refactoring.guru/smells/divergent-change)
