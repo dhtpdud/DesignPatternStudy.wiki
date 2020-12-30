@@ -70,4 +70,4 @@ class Program
 하지만, 정사각형에서는 ```SetWidth(double w)```와 ```SetHeight(double h)```의 기능이 바뀌게 되는데,  
 둘 중 어떤 메소드를 호출하던, ```가로```와 ```세로```의 **길이를 한번에 수정한다.**
 
-**길이를 각각 따로 변경한다**고 설명한 직사각형의 ```SetWidth(double w)```와 ```SetHeight(double h)```의 사후 조건을 무력화(위반)한다.<sup>🛑LSP위반</sup>
+**길이를 각각 따로 변경한다**고 설명한 직사각형의 ```SetWidth(double w)```와 ```SetHeight(double h)```의 사후 조건을 무력화(위반)한다.<sup>출처: [위키백과](https://ko.wikipedia.org/wiki/%EB%A6%AC%EC%8A%A4%EC%BD%94%ED%94%84_%EC%B9%98%ED%99%98_%EC%9B%90%EC%B9%99#%EC%A0%84%ED%98%95%EC%A0%81%EC%9D%B8_%EC%9C%84%EB%B0%98)</sup>  <sup>🛑LSP위반</sup>
