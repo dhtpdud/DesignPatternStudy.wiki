@@ -421,7 +421,7 @@ public class NYPizzaStore : PizzaStore
 	protected override Pizza CreatePizza(string type)    // 팩토리 메소드 구현
 	{
 		Pizza pizza = null;
-		IPizzaIngredientFactory ingredientFactory = new NYPizzaIngredientFactory();    // 추상 팩토리 선언 및 초기화
+		IPizzaIngredientFactory ingredientFactory = new NYPizzaIngredientFactory();    // 추상 팩토리 객체 선언 및 초기화
 
 		switch (type)
 		{
@@ -454,7 +454,7 @@ public class ChicagoPizzaStore : PizzaStore
 	protected override Pizza CreatePizza(string type)    // 팩토리 메소드 구현
 	{
 		Pizza pizza = null;
-		IPizzaIngredientFactory ingredientFactory = new ChicagoPizzaIngredientFactory();    // 추상 팩토리 선언 및 초기화
+		IPizzaIngredientFactory ingredientFactory = new ChicagoPizzaIngredientFactory();    // 추상 팩토리 객체 선언 및 초기화
 
 		switch (type)
 		{
@@ -483,7 +483,7 @@ public class ChicagoPizzaStore : PizzaStore
 
 #### 재료 공장
 
-**ProductA, B, C...(추상) 클래스**
+**ProductA, B, C...(추상) 클래스 - 재료군**
 ~~~~c#
 public interface IClams { string toString(); }
 public interface IPepperoni { string toString(); }
@@ -493,7 +493,7 @@ public interface ISauce { string toString(); }
 public interface IDough { string toString(); }
 ~~~~
 
-**ProductA, B, C... 클래스**
+**ProductA, B, C... 클래스 - 재료**
 ~~~~c#
 public class FreshClams : IClams
 {
@@ -609,7 +609,7 @@ public class ThickCrustDough : IDough
 }
 ~~~~
 
-**AbstractFactory(추상) 클래스**
+**AbstractFactory(추상) 클래스 - 재료 공장**
 ~~~~c#
 public interface IPizzaIngredientFactory
 {
@@ -623,7 +623,7 @@ public interface IPizzaIngredientFactory
 }
 ~~~~
 
-**Factory 클래스**
+**Factory 클래스 - 재료 공장의 브랜드들**
 ~~~~c#
 public class NYPizzaIngredientFactory : IPizzaIngredientFactory
 {
@@ -732,3 +732,8 @@ class MainClass
 ***
 
 # 두 패턴의 공통점과 차이점
+
+`팩토리 메소드` < `추상 팩토리`
+
+`팩토리 메소드`는 상속을 통해 메소드를 구현하고, `팩토리 메소드`의 **반환값 클래스(Pizza)의 객체만** 만듬  
+`추상 팩토리`는 원하는 공장 브랜드의 객체를 생성해, 공장의 **제품군들(IClams, IPepperoni, IVeggies... 등)의 객체**를 만듬
