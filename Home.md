@@ -24,7 +24,7 @@
   - [팩토리 패턴 (Factory pattern)](https://github.com/dhtpdud/DesignPatternStudy/wiki/%ED%8C%A9%ED%86%A0%EB%A6%AC-%ED%8C%A8%ED%84%B4-(Factory-pattern))
     - [팩토리 메소드 패턴](https://github.com/dhtpdud/DesignPatternStudy/wiki/%ED%8C%A9%ED%86%A0%EB%A6%AC-%ED%8C%A8%ED%84%B4-(Factory-pattern)#팩토리-메소드-패턴-factory-method-pattern)
     - [추상 팩토리 패턴](https://github.com/dhtpdud/DesignPatternStudy/wiki/%ED%8C%A9%ED%86%A0%EB%A6%AC-%ED%8C%A8%ED%84%B4-(Factory-pattern)#추상-팩토리-패턴-abstract-factory-pattern)
-    - [두 패턴의 공통점과 차이점](https://github.com/dhtpdud/DesignPatternStudy/wiki/%ED%8C%A9%ED%86%A0%EB%A6%AC-%ED%8C%A8%ED%84%B4-(Factory-pattern)#두-패턴의-공통점과-차이점)
+    - [두 패턴의 차이점](https://github.com/dhtpdud/DesignPatternStudy/wiki/%ED%8C%A9%ED%86%A0%EB%A6%AC-%ED%8C%A8%ED%84%B4-(Factory-pattern)#두-패턴의-차이점)
   - [싱글턴 패턴 (Singleton pattern)](https://github.com/dhtpdud/DesignPatternStudy/wiki/%EC%8B%B1%EA%B8%80%ED%84%B4-%ED%8C%A8%ED%84%B4-(Singleton-pattern))
 - 구조 패턴
   - [데코레이터 패턴 (Decorator pattern)](https://github.com/dhtpdud/DesignPatternStudy/wiki/%EB%8D%B0%EC%BD%94%EB%A0%88%EC%9D%B4%ED%84%B0-%ED%8C%A8%ED%84%B4-(Decorator-pattern))
