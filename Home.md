@@ -11,6 +11,7 @@
 
 
 ## 목차
+- [상속과 구성]()
 - SOLID 원칙<sup name="a1">[[1]](#f1)</sup>
   - [Single Responsiblity Principle (단일 책임 원칙)](https://github.com/dhtpdud/DesignPatternStudy/wiki/SOLID:-Single-Responsiblity-Principle-(%EB%8B%A8%EC%9D%BC-%EC%B1%85%EC%9E%84-%EC%9B%90%EC%B9%99))
   - [Open-Closed Principle (개방-패쇄 원칙)](https://github.com/dhtpdud/DesignPatternStudy/wiki/SOLID:-Open-Closed-Principle-(%EA%B0%9C%EB%B0%A9-%ED%8F%90%EC%87%84-%EC%9B%90%EC%B9%99))
