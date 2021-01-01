@@ -36,11 +36,11 @@ public sealed class Singleton
 
     private Singleton() { }
 
-    public static Singleton getInstance()    // get메소드를 이용해 원할 때, 객체를 만들 수 있도록 합니다. (게으른 인스턴스 생성)
+    public static Singleton getInstance()    // get메소드를 이용해 원할 때, 객체를 만들 수 있도록 함 (게으른 인스턴스 생성)
     {
         if (instance == null)
         {
-            lock (typeof(Singleton))    // lock을 사용해 만일 멀티스레딩 호출로 인해, 객체가 두개이상 생기는 것을 방지합니다.
+            lock (typeof(Singleton))    // lock을 사용해 만일 멀티스레딩 호출로 인해, 객체가 두개이상 생기는 것을 방지
             {
                 if (instance == null)
                 {
