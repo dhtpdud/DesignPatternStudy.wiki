@@ -1,9 +1,3 @@
-### 목차
-1. [싱글턴 패턴](#싱글턴-패턴-singleton-pattern)
-2. [🛑SRP위반?](#srp위반)
-
-***
-
 # 싱글턴 패턴 (Singleton pattern)
 > **특정 클래스**에 대해서 **객체 인스턴스가 하나만** 만들어질 수 있도록 해주는 패턴.<sup>출처: Head First Design Pattern</sup>
 
