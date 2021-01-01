@@ -20,7 +20,7 @@
 ~~~~c#
 public sealed class Singleton
 {
-    public static Singleton Instance { get; } = new Singleton();
+    public static Singleton Instance { get; } = new Singleton();    // 어플리케이션 시작과 동시에 초기화
 
     private Singleton() { }
 }
