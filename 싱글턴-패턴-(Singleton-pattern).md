@@ -36,7 +36,7 @@ public sealed class Singleton
 
     private Singleton() { }
 
-    public static Singleton getInstance()    // get메소드를 이용해 원할 때, 객체를 만들 수 있도록 함 (게으른 인스턴스 생성)
+    public static Singleton getInstance()    // get메소드를 이용해 원할 때 객체를 생성하도록 함 (게으른 인스턴스 생성)
     {
         if (instance == null)
         {
