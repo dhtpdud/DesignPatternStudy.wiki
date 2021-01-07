@@ -29,7 +29,7 @@
 <sup>출처: [서기리보이의 블로그](https://invincibletyphoon.tistory.com/20)</sup>
 
 ## 예제 (객체 어댑터)
-### C to 라이트닝 젠더<sup> C# 출처: [위키피디아](https://en.wikipedia.org/wiki/Adapter_pattern#Java)</sup>
+### C to 라이트닝 젠더<sup>C# 출처: [위키피디아](https://en.wikipedia.org/wiki/Adapter_pattern#Java)</sup>
 **`Target`(추상) 인터페이스**
 ~~~~c#
 interface TypeCPhone
