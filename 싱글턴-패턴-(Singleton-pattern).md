@@ -78,7 +78,7 @@ class Singleton : MonoBehaviour
 
 ### 각주
 
-<sup name="a1">[1]</sup>클래스에 적용된 경우 sealed 한정자는 다른 클래스가 해당 클래스에서 상속하지 못하도록 합니다.<sup>출처: [마이크로소프트](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/sealed) [[↺]](#f1)</sup>
+><sup name="a1">[1]</sup>클래스에 적용된 경우 sealed 한정자는 **다른 클래스가 해당 클래스에서 상속하지 못하도록 합니다.**<sup>출처: [마이크로소프트](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/sealed) [[↺]](#f1)</sup>
  
 `sealed`를 사용하면 얻을 수 있는 이점
 > 1. C# sealed 클래스의 함수는 오버라이드 되지 않음.
