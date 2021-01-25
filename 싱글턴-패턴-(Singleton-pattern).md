@@ -21,7 +21,7 @@ public sealed class Singleton
 ~~~~
 `sealed`란?<sup name="f1">[[1]](#a1)</sup>
 
-### 방법2 - 게으른 인스턴스 생성 (Lazy initialization)<sup>C#</sup>
+### 방법2 - 게으른 인스턴스 생성<sup name="f2">[[2]](#a2)</sup> (Lazy initialization)<sup>C#</sup>
 ~~~~c#
 public sealed class Singleton
 {
@@ -86,3 +86,6 @@ class Singleton : MonoBehaviour
 > 3. 가상 함수 테이블은 조회 시간이 상대적으로 짦음.
 > 4. callvirt 보다 속도에서 유리함.  
 > <sup>출처: [코딩 기록](https://codingcoding.tistory.com/152)</sup>
+
+><sup name="a2">[2]</sup> **게으른 인스턴스 생성 이란?** <sup>[[↺]](#f2)</sup>  
+>[방법1](#방법1c)과 다르게 get메소드를 이용해 원할 때 객체를 생성하도록 함
