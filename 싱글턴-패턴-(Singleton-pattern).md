@@ -88,4 +88,4 @@ class Singleton : MonoBehaviour
 > <sup>출처: [코딩 기록](https://codingcoding.tistory.com/152)</sup>
 
 ><sup name="a2">[2]</sup> **게으른 인스턴스 생성 이란?** <sup>[[↺]](#f2)</sup>  
->[방법1](#방법1c)과 다르게 get메소드를 이용해 원할 때 객체를 생성하도록 함
+>[방법1](#방법1c)과 다르게 getter메소드를 이용해 원할 때 객체를 생성하도록 함
