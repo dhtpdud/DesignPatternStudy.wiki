@@ -23,7 +23,7 @@
     - [의존이란?](https://github.com/dhtpdud/DesignPatternStudy/wiki/SOLID:-Dependency-Inversion-Principle-(%EC%9D%98%EC%A1%B4-%EC%97%AD%EC%A0%84-%EC%9B%90%EC%B9%99)#f1)
     - [의존성 주입이란?](https://github.com/dhtpdud/DesignPatternStudy/wiki/SOLID:-Dependency-Inversion-Principle-(%EC%9D%98%EC%A1%B4-%EC%97%AD%EC%A0%84-%EC%9B%90%EC%B9%99)#f2)
 - 기타 원칙
-  - [최소 지식 원칙 (데메테르의 법칙)]()
+  - [최소 지식 원칙 (데메테르의 법칙)](https://github.com/dhtpdud/DesignPatternStudy/wiki/%EC%B5%9C%EC%86%8C-%EC%A7%80%EC%8B%9D-%EC%9B%90%EC%B9%99-(%EB%8D%B0%EB%A9%94%ED%85%8C%EB%A5%B4%EC%9D%98-%EB%B2%95%EC%B9%99))
 
 ### 패턴 목록
 
