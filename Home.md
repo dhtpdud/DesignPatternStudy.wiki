@@ -21,6 +21,7 @@
   - [Dependency Inversion Principle (의존 역전 원칙)](https://github.com/dhtpdud/DesignPatternStudy/wiki/SOLID:-Dependency-Inversion-Principle-(%EC%9D%98%EC%A1%B4-%EC%97%AD%EC%A0%84-%EC%9B%90%EC%B9%99))
     - [의존이란?](https://github.com/dhtpdud/DesignPatternStudy/wiki/SOLID:-Dependency-Inversion-Principle-(%EC%9D%98%EC%A1%B4-%EC%97%AD%EC%A0%84-%EC%9B%90%EC%B9%99)#f1)
     - [의존성 주입이란?](https://github.com/dhtpdud/DesignPatternStudy/wiki/SOLID:-Dependency-Inversion-Principle-(%EC%9D%98%EC%A1%B4-%EC%97%AD%EC%A0%84-%EC%9B%90%EC%B9%99)#f2)
+- [최소 지식 원칙 (데메테르의 법칙)]()
 - 생성 패턴
   - [팩토리 패턴 (Factory pattern)](https://github.com/dhtpdud/DesignPatternStudy/wiki/%ED%8C%A9%ED%86%A0%EB%A6%AC-%ED%8C%A8%ED%84%B4-(Factory-pattern))
     - [팩토리 메소드 패턴](https://github.com/dhtpdud/DesignPatternStudy/wiki/%ED%8C%A9%ED%86%A0%EB%A6%AC-%ED%8C%A8%ED%84%B4-(Factory-pattern)#팩토리-메소드-패턴-factory-method-pattern)
