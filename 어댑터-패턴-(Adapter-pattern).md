@@ -46,11 +46,11 @@ interface LightningPhone
 
 **`Adapter` 클래스**
 ~~~~c#
-class LightningToTypeCAdapter : TypeCPhone
+class TypeCToLightningAdapter : TypeCPhone
 {
     private readonly LightningPhone lightningPhone;
 
-    public LightningToTypeCAdapter(LightningPhone lightningPhone)
+    public TypeCToLightningAdapter (LightningPhone lightningPhone)
     {
         this.lightningPhone = lightningPhone;
     }
@@ -145,7 +145,7 @@ class MainClass
         rechargeLightningPhone(iPhone);
 
         Console.WriteLine("\n아이폰 충전중 : C타입 케이블");
-        LightningToTypeCAdapter adapter = new LightningToTypeCAdapter(iPhone);  //어댑터
+        TypeCToLightningAdapter adapter = new TypeCToLightningAdapter(iPhone);  //어댑터
         rechargeTypeCPhone(adapter);
     }
 }
