@@ -52,7 +52,10 @@
   - [스테이트 패턴 (State pattern)](https://github.com/dhtpdud/DesignPatternStudy/wiki/%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%8A%B8-%ED%8C%A8%ED%84%B4-(State-pattern))
     - [스트래티지 패턴과의 유사성](https://github.com/dhtpdud/DesignPatternStudy/wiki/%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%8A%B8-%ED%8C%A8%ED%84%B4-(State-pattern)#%EC%8A%A4%ED%8A%B8%EB%9E%98%ED%8B%B0%EC%A7%80-%ED%8C%A8%ED%84%B4strategy-pattern%EA%B3%BC%EC%9D%98-%EC%9C%A0%EC%82%AC%EC%84%B1)
 
-- 컴파운드 패턴 (Compound pattern)
+- 기타 패턴
+  - 컴파운드 패턴 (Compound pattern)
+  - 메소드 체이닝 (Method chaining)
+  - Dispose 패턴 (Dispose pattern)
 
 ***
 
